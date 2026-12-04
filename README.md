@@ -14,11 +14,9 @@
   <a href="mailto:miguel.angelo09@aluno.ifce.edu.br"><img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=maildotru&logoColor=70E0B5" alt="E-mail"></a>
 </p>
 
-## Estudos e tecnologias
+## Linguagens e tecnologias
 
-- **Python** — meu foco de estudo agora.
-- **HTML e CSS** — já estudei um pouco de estrutura e estilo para páginas web.
-- **C++ e Arduino** — já usei C++ para escrever código para Arduino.
+**Estudando agora:** Python
 
 <p>
   <img src="https://img.shields.io/badge/Python-19232C?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
@@ -30,7 +28,7 @@
 
 ## Idiomas
 
-Português e inglês.
+🇧🇷 🇺🇸
 
 ## Ambiente e ferramentas
 
@@ -39,9 +37,12 @@ Português e inglês.
   <img src="https://img.shields.io/badge/CachyOS-19232C?style=flat-square" alt="CachyOS">
   <img src="https://img.shields.io/badge/Niri-19232C?style=flat-square" alt="Niri">
   <img src="https://img.shields.io/badge/Noctalia-19232C?style=flat-square" alt="Noctalia">
+  <img src="https://img.shields.io/badge/Windows-19232C?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/VS%20Code-19232C?style=flat-square" alt="VS Code">
+  <img src="https://img.shields.io/badge/Arduino%20IDE-19232C?style=flat-square&logo=arduino&logoColor=38CAC9" alt="Arduino IDE">
 </p>
 
-Uso CachyOS com Niri e Noctalia no meu notebook.
+Uso Windows e CachyOS com Niri e Noctalia.
 
 ## Atividade no GitHub
 
