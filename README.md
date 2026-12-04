@@ -50,6 +50,6 @@
 
 <p align="center">
   <a href="https://github.com/Angelosxzz#year-link">
-    <img src="./assets/contributions.svg" alt="Mapa de contribuições públicas de Angelosxzz no GitHub" width="820">
+    <img src="./assets/contributions-angels.svg" alt="Mapa de contribuições com dois anjos coletando estrelas" width="820">
   </a>
 </p>
