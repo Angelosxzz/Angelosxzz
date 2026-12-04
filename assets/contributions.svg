@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 682 154" role="img" aria-labelledby="title">
-  <title id="title">Contribuições públicas de Angelosxzz com um cursor animado</title>
+  <title id="title">Contribuições públicas de Angelosxzz com duas raquetes rebatendo uma bola</title>
   <rect x="1" y="1" width="680" height="152" rx="15" fill="#080808" stroke="#383838"/>
   <text x="29" y="29" font-family="monospace" font-size="13" fill="#fff">Angelosxzz / Contribuições públicas</text>
   <rect x="29" y="44" width="9" height="9" rx="2" fill="#262626"/>
@@ -372,10 +372,16 @@
   <rect x="617" y="116" width="9" height="9" rx="2" fill="#262626"/>
   <rect x="629" y="116" width="9" height="9" rx="2" fill="#262626"/>
   <rect x="641" y="116" width="9" height="9" rx="2" fill="#262626"/>
-  <g fill="none" stroke="#fff" opacity=".75">
-    <rect x="24" y="41" width="17" height="89" rx="4" stroke-opacity=".25" />
-    <path d="M29 135h7" stroke-linecap="round" stroke-width="2"/>
-    <animateTransform attributeName="transform" type="translate"
-       values="0 0;624 0;0 0" dur="12s" repeatCount="indefinite"/>
+  <g fill="#fff">
+    <rect x="13" y="80" width="4" height="22" rx="2">
+      <animate attributeName="y" values="80;80;50;50;80" keyTimes="0;.25;.5;.75;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="666" y="46" width="4" height="22" rx="2">
+      <animate attributeName="y" values="46;46;100;100;46" keyTimes="0;.25;.5;.75;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <circle r="3.5">
+      <animateMotion path="M21 91 L662 57 L21 61 L662 111 L21 91" dur="7s" calcMode="linear"
+        keyPoints="0;.25;.5;.75;1" keyTimes="0;.25;.5;.75;1" repeatCount="indefinite"/>
+    </circle>
   </g>
 </svg>
