@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile.svg" alt="angellsxzz em um cartão animado de terminal" width="840">
+  <img src="./assets/profile-angellsxzz.svg" alt="angellsxzz em um cartão animado de terminal" width="840">
 </p>
 
 <h1 align="center">angellsxzz</h1>
