@@ -48,8 +48,6 @@
           <tspan x="-138" y="74.75">                           \__,-`\___/</tspan>
           <tspan x="-138" y="81.25">                           (_)     |__)     mic</tspan>
         </text>
-        <animateTransform attributeName="transform" type="scale"
-          values="1 1;0.10 1;-1 1;-0.10 1;1 1" dur="8s" repeatCount="indefinite"/>
       </g>
     </g>
   </g>
