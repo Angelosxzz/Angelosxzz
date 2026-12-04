@@ -5,7 +5,7 @@
 <h1 align="center">Angelosxzz</h1>
 
 <p align="center">
-  Estudando Python e explorando programação com Arduino e na web.
+  Gosto de automatizar tarefas, criar apps, personalizar meu Linux, fazer root no Android e descobrir apps de código aberto que facilitam o dia a dia.
 </p>
 
 <p align="center">
