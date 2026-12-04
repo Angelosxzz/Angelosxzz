@@ -45,9 +45,12 @@
   <img src="https://img.shields.io/badge/Windows-111111?style=for-the-badge" alt="Windows">
   <img src="https://img.shields.io/badge/VS%20Code-111111?style=for-the-badge" alt="VS Code">
   <img src="https://img.shields.io/badge/Arduino%20IDE-111111?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino IDE">
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/pip-111111?style=for-the-badge&logo=pypi&logoColor=white" alt="pip">
+  <img src="https://img.shields.io/badge/Android%20Studio%20%2F%20ADB-111111?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio / ADB">
 </p>
 
-Uso Windows e CachyOS com Niri e Noctalia.
+Uso Windows e CachyOS com Niri e Noctalia. Acesso o GitHub pelo navegador e uso pip para instalar pacotes Python.
 
 ## Atividade no GitHub
 
