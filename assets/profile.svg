@@ -2,25 +2,25 @@
   <title id="title">Angelosxzz — cartão de terminal</title>
   <defs>
     <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#18232c"/>
-      <stop offset="1" stop-color="#090e15"/>
+      <stop stop-color="#171717"/>
+      <stop offset="1" stop-color="#050505"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="838" height="250" rx="18" fill="url(#bg)" stroke="#385255" stroke-width="2"/>
-  <path d="M2 46h836" stroke="#385255"/>
-  <circle cx="26" cy="24" r="5" fill="#ff8b85"/>
-  <circle cx="44" cy="24" r="5" fill="#ffcc80"/>
-  <circle cx="62" cy="24" r="5" fill="#70e0b5"/>
+  <rect x="1" y="1" width="838" height="250" rx="18" fill="url(#bg)" stroke="#444444" stroke-width="2"/>
+  <path d="M2 46h836" stroke="#444444"/>
+  <circle cx="26" cy="24" r="5" fill="#777777"/>
+  <circle cx="44" cy="24" r="5" fill="#aaaaaa"/>
+  <circle cx="62" cy="24" r="5" fill="#ffffff"/>
   <g font-family="monospace">
-    <text x="86" y="29" fill="#a3b8c5" font-size="14">~/github/Angelosxzz</text>
-    <text x="36" y="100" fill="#70e0b5" font-size="18">$ whoami</text>
-    <text x="36" y="151" fill="#effff9" font-size="39" font-weight="bold">@Angelosxzz</text>
-    <text x="36" y="194" fill="#a3b8c5" font-size="17">“Porque para Deus nada é impossível.”</text>
-    <text x="36" y="217" fill="#70e0b5" font-size="12">Gabriel · Lucas 1:37</text>
+    <text x="86" y="29" fill="#bdbdbd" font-size="14">~/github/Angelosxzz</text>
+    <text x="36" y="100" fill="#ffffff" font-size="18">$ whoami</text>
+    <text x="36" y="151" fill="#f5f5f5" font-size="39" font-weight="bold">@Angelosxzz</text>
+    <text x="36" y="194" fill="#bdbdbd" font-size="17">“Porque para Deus nada é impossível.”</text>
+    <text x="36" y="217" fill="#ffffff" font-size="12">Gabriel · Lucas 1:37</text>
     <g transform="translate(676 148)">
       <desc>Angel, arte ASCII de Joan Stark (Spunk). https://asciiart.website/art/5603</desc>
       <g>
-        <text fill="#70e0b5" font-size="9" xml:space="preserve">
+        <text fill="#ffffff" font-size="9" xml:space="preserve">
           <tspan x="-124" y="-80">                 _..---.._</tspan>
           <tspan x="-124" y="-72">               .' .-'''-. '.</tspan>
           <tspan x="-124" y="-64">              / .'  _..._'. \</tspan>
@@ -46,7 +46,7 @@
       </g>
     </g>
   </g>
-  <rect x="329" y="124" width="12" height="31" rx="2" fill="#70e0b5">
+  <rect x="329" y="124" width="12" height="31" rx="2" fill="#ffffff">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.48;.5;.98;1" dur="1.5s" repeatCount="indefinite"/>
   </rect>
 </svg>
