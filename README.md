@@ -1,16 +1,52 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/profile.svg" alt="Angelosxzz em um cartão animado de terminal" width="840">
+</p>
 
-<!--
-**Angelosxzz/Angelosxzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Angelosxzz</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Estudando Python e explorando programação com Arduino e na web.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/Angelosxzz"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.instagram.com/angellsxzz/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"></a>
+  <a href="mailto:miguel.angelo09@aluno.ifce.edu.br"><img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=maildotru&logoColor=70E0B5" alt="E-mail"></a>
+</p>
+
+## Estudos e tecnologias
+
+- **Python** — meu foco de estudo agora.
+- **HTML e CSS** — já estudei um pouco de estrutura e estilo para páginas web.
+- **C++ e Arduino** — já usei C++ para escrever código para Arduino.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-19232C?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
+  <img src="https://img.shields.io/badge/HTML-19232C?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-19232C?style=flat-square&logo=css&logoColor=AC79FF" alt="CSS">
+  <img src="https://img.shields.io/badge/C%2B%2B-19232C?style=flat-square&logo=cplusplus&logoColor=77B7FF" alt="C++">
+  <img src="https://img.shields.io/badge/Arduino-19232C?style=flat-square&logo=arduino&logoColor=38CAC9" alt="Arduino">
+</p>
+
+## Idiomas
+
+Português e inglês.
+
+## Ambiente e ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-19232C?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/CachyOS-19232C?style=flat-square" alt="CachyOS">
+  <img src="https://img.shields.io/badge/Niri-19232C?style=flat-square" alt="Niri">
+  <img src="https://img.shields.io/badge/Noctalia-19232C?style=flat-square" alt="Noctalia">
+</p>
+
+Uso CachyOS com Niri e Noctalia no meu notebook.
+
+## Atividade no GitHub
+
+<p align="center">
+  <a href="https://github.com/Angelosxzz#year-link">
+    <img src="https://ghchart.rshah.org/329a7e/Angelosxzz" alt="Mapa de contribuições públicas de Angelosxzz no GitHub" width="820">
+  </a>
+</p>
