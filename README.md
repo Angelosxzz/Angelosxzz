@@ -5,7 +5,7 @@
 <h1 align="center">Angelosxzz</h1>
 
 <p align="center">
-  Gosto de automatizar tarefas, criar apps, personalizar meu Linux, fazer root no Android e descobrir apps de código aberto que facilitam o dia a dia.
+  Gosto de automatizar tarefas, desenvolver aplicativos e personalizar Linux e Android. Também exploro root no Android e ferramentas de código aberto para o dia a dia.
 </p>
 
 <p align="center">
@@ -25,6 +25,11 @@
   <img src="https://img.shields.io/badge/c%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Arduino-111111?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino">
 </p>
+
+## Próximos passos
+
+- Melhorar meu aplicativo de horários de ônibus.
+- Criar meu primeiro projeto com ESP32.
 
 ## Idiomas
 
