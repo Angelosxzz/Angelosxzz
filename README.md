@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/profile.svg" alt="Angelosxzz em um cartão animado de terminal" width="840">
+  <img src="./assets/profile.svg" alt="angellsxzz em um cartão animado de terminal" width="840">
 </p>
 
-<h1 align="center">Angelosxzz</h1>
+<h1 align="center">angellsxzz</h1>
 
 <p align="center">
   Estudante do IFCE, campus Maranguape. Tenho interesse em automação, desenvolvimento de aplicativos e ferramentas de código aberto, especialmente para Linux e Android.
