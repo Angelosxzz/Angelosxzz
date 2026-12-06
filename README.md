@@ -12,6 +12,9 @@
 <p align="center">
   <a href="https://github.com/Angelosxzz"><img src="https://img.shields.io/badge/github-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.instagram.com/angellsxzz/"><img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://open.spotify.com/user/31k3m3xuuov3owqj2zc3pezamqoa"><img src="https://img.shields.io/badge/Spotify-111111?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"></a>
+  <img src="https://img.shields.io/badge/Discord-angellsxzz-111111?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: angellsxzz">
+  <a href="https://www.roblox.com/users/9976663280/profile"><img src="https://img.shields.io/badge/Roblox-111111?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox"></a>
   <a href="mailto:miguel.angelo09@aluno.ifce.edu.br"><img src="https://img.shields.io/badge/E--mail-111111?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
