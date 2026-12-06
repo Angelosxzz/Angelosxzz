@@ -56,14 +56,8 @@ Tenho contato com estas linguagens nos estudos e nos projetos, ainda em aprendiz
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Cloudflare-111111?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
   <img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Arduino%20IDE-111111?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino IDE">
   <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/OpenStreetMap-111111?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
-  <img src="https://img.shields.io/badge/Leaflet-111111?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet">
-  <img src="https://img.shields.io/badge/Google%20Gemini-111111?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
-  <img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
 </p>
 
 ### Ambiente
@@ -74,8 +68,6 @@ Tenho contato com estas linguagens nos estudos e nos projetos, ainda em aprendiz
   <img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
   <img src="https://img.shields.io/badge/Arch%20Linux-111111?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux">
   <img src="https://img.shields.io/badge/CachyOS-111111?style=for-the-badge" alt="CachyOS">
-  <img src="https://img.shields.io/badge/Niri-111111?style=for-the-badge&logo=niri&logoColor=white" alt="Niri">
-  <img src="https://img.shields.io/badge/Noctalia-111111?style=for-the-badge" alt="Noctalia">
 </p>
 
 **Idiomas** · 🇧🇷 🇺🇸
