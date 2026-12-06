@@ -35,7 +35,9 @@ Ferramenta web de estudo para prática de redação do ENEM, com comentários po
 
 ## Tecnologias e ferramentas
 
-### Linguagens
+### Linguagens em aprendizado e usadas nos projetos
+
+Tenho contato com estas linguagens nos estudos e nos projetos, ainda em aprendizado. No desenvolvimento, conto com apoio de ferramentas de IA.
 
 <p>
   <img src="https://img.shields.io/badge/java-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
