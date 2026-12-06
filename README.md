@@ -64,6 +64,8 @@ Tenho contato com estas linguagens nos estudos e nos projetos, ainda em aprendiz
 <p>
   <img src="https://img.shields.io/badge/Windows-111111?style=for-the-badge" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
+  <img src="https://img.shields.io/badge/Arch%20Linux-111111?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux">
   <img src="https://img.shields.io/badge/CachyOS-111111?style=for-the-badge" alt="CachyOS">
   <img src="https://img.shields.io/badge/Niri-111111?style=for-the-badge&logo=niri&logoColor=white" alt="Niri">
   <img src="https://img.shields.io/badge/Noctalia-111111?style=for-the-badge" alt="Noctalia">
