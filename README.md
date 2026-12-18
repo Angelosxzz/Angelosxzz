@@ -35,6 +35,8 @@ Aplicativo Android e versão web para consultar previsões de passagem de ônibu
 
 Ferramenta web de estudo para prática de redação do ENEM, com comentários por competência e transcrição de foto.
 
+[![Acessar CorrigeAI](https://img.shields.io/badge/Acessar_CorrigeAI-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lsd.maranguape.ifce.edu.br:8004/)
+
 - JavaScript e Node.js
 - Integração com a API do Gemini
 
