@@ -24,8 +24,8 @@
 
 Aplicativo Android e versão web para consultar previsões de passagem de ônibus em Maranguape. Desenvolvido com apoio de IA.
 
-[![Baixar APK para Android](https://img.shields.io/badge/Baixar_APK-197447?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Angelosxzz/MeuOnibus-Downloads/releases/download/v0.6.4/Meu-Onibus-0.6.4.apk)
-[![Abrir versão web](https://img.shields.io/badge/Abrir_no_navegador-24292F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meu-onibus.pages.dev/web/)
+[![Baixar APK para Android](https://img.shields.io/badge/Baixar_APK-111111?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Angelosxzz/MeuOnibus-Downloads/releases/download/v0.6.4/Meu-Onibus-0.6.4.apk)
+[![Abrir versão web](https://img.shields.io/badge/Abrir_no_navegador-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meu-onibus.pages.dev/web/)
 
 - Java e Android Views no aplicativo
 - API em Cloudflare Worker, com banco SQLite/D1
